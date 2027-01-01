@@ -42,7 +42,7 @@ if prompt := st.chat_input("Shashank AI se kuch bhi puchein..."):
     ]
 
     response = client.models.generate_content(
-       model="gemini-2.5-flash-lite",
+  model="gemini-3.5-flash-lite",
         contents=chat_history,
         config=types.GenerateContentConfig(
             system_instruction=SYSTEM_PROMPT,
